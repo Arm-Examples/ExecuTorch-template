@@ -16,7 +16,7 @@ This repository provides ready-to-adapt templates for deploying
 systems. Choose a CMSIS or Zephyr template for CPU-only inference or for
 hardware-accelerated inference with an Arm Ethos-U NPU.
 
-<img src="https://raw.githubusercontent.com/Arm-Examples/.github/main/profile/executorch-models.svg" alt="ExecuTorch model deployment flow" width="500">
+<img src="https://raw.githubusercontent.com/Arm-Examples/.github/main/profile/executorch-models.png" alt="ExecuTorch model deployment flow">
 
 ## What you can do
 
